@@ -135,3 +135,30 @@ i18n-unused-keys-report.json
 pnpm-lock.yaml
 .turbo
 spaHtmlTemplates.ts
+
+################################################################
+# Personal development files (do not commit)
+################################################################
+
+# Personal learning notes
+docs/my-notes/
+*.backup
+*学习方案*.md
+*学习计划*.md
+
+# Personal plugins (WIP, not ready for commit)
+my-plugins/
+
+# Local experiments
+experiments/
+*.local.ts
+*.local.tsx
+*.test.local.*
+
+# Personal IDE configs
+.vscode/settings.json
+.vscode/launch.json
+
+# Cursor/Claude local rules
+.cursorrules.local
+CLAUDE.md.local
